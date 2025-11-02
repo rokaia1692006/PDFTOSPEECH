@@ -1,0 +1,101 @@
+body {
+  background: linear-gradient(130deg, #4821f6, #0f3cc5, #21d4fd);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: black;
+}
+
+.title {
+  font-size: 2.8em;
+  margin-bottom: 40px;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+form {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px 50px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 420px;
+  max-width: 90%;
+  backdrop-filter: blur(8px);
+}
+
+.progress {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #222;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+ justify-content: flex-end;
+  gap: 20px;
+  width: 100%;
+
+}
+
+label {
+  font-weight: 600;
+  width: 130px;
+  text-align: right;
+}
+
+input[type="file"],
+input[type="range"],
+button {
+  flex: 1;
+}
+
+.range-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+input[type="range"] {
+  width: 100%;
+}
+
+input[type="file"] {
+  border: 2px dashed #4caf50;
+  border-radius: 6px;
+  padding: 6px;
+  background: #f9f9f9;
+  transition: border-color 0.3s;
+}
+
+input[type="file"]:hover {
+  border-color: #21d4fd;
+}
+
+button {
+  background-color: #4caf50;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1em;
+  font-weight: 600;
+  transition: background-color 0.3s, transform 0.2s;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+}

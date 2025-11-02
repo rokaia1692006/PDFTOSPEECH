@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF TO AUDIOBOOK</title>
+   <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <h2 class = "title">TURN PDF TO AUDIOBOOK</h2>
+    <form id ="uploadForm">
+         <div class="form-row">
+        <label for="pdf"> SELECT THE FILE </label>
+         <input type="file" name="pdf" accept=".pdf" required>
+       </div>
+        <div class="form-row">
+  <label for="speed">Speed:</label>
+  <div class="range-container">
+    <input type="range" id="speed" name="speed" min="0" max="100" value="50" 
+           oninput="displayValue.value=this.value">
+    <output id="displayValue">50</output>
+  </div>
+</div>
+        <button type="submit"> CONVERT </button>
+
+    </form>
+    
+</body>
+<script src="script.js"></script>
+</html>
