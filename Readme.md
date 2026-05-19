@@ -1,5 +1,5 @@
 # PDF TO SPEECH
-
+Turns any pdf into mp3 , files are given via user freindly ui 
 ## REQUIREMENTS
 PYTHON < 3.10
 ``` bash
